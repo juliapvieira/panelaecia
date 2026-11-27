@@ -1,0 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça os produtos da Panela & Cia.">
+
+    <title>Produtos | Panela & Cia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produtos.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header class="topo">
+
+        <div class="container nav-wrap">
+
+            <a class="logo" href="index.html">
+                <img class="logo-imagem" src="img/3.png" alt="Logo Panela & Cia">
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="menu">
+
+                <a href="index.html">Início</a>
+                <a href="index.html#sobre">Sobre nós</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="index.html#feiras">Onde estamos</a>
+                <a href="index.html#avaliacoes">Avaliações</a>
+
+                <a class="menu-contato"
+                   href="https://wa.me/5511955506180"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Fale conosco
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="catalogo-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">PAN​ELA & CIA | NOSSO CATÁLOGO</p>
+
+                <h1>
+                    Produtos para facilitar
+                    <br>
+                    <em>o seu dia a dia.</em>
+                </h1>
+
+                <p class="catalogo-descricao">
+                    Conheça algumas das opções que fazem parte
+                    do nosso catálogo e descubra como cada produto
+                    pode ser útil na sua casa.
+                </p>
+
+                <div class="catalogo-detalhe">
+                    <span></span>
+                    EXPLORE NOSSOS PRODUTOS
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="catalogo-section">
+
+            <div class="container">
+
+                <div class="catalogo-titulo">
+
+                    <div>
+                        <p class="eyebrow">ENCONTRE O QUE PROCURA</p>
+
+                        <h2>
+                            Nosso
+                            <em>catálogo.</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Explore as categorias e conheça os produtos
+                        disponíveis na Panela & Cia.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+                <div class="filtros">
+
+                    <button class="filtro ativo" data-categoria="todos">
+                        Todos
+                    </button>
+
+                    <button class="filtro" data-categoria="panelas">
+                        Panelas
+                    </button>
+
+                    <button class="filtro" data-categoria="utensilios">
+                        Utensílios
+                    </button>
+
+                    <button class="filtro" data-categoria="organizacao">
+                        Organização
+                    </button>
+
+                    <button class="filtro" data-categoria="outros">
+                        Outros
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUTOS -->
+                <div class="catalogo-grid">
+
+
+                    <!-- PRODUTO 01 -->
+                    <article class="item-produto" data-categoria="panelas">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/panela.jpg"
+                                 alt="Foto do produto 01"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/produto-01.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">PANELAS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 01</span>
+
+                            <h3>Panela de pressão</h3>
+
+                            <p class="produto-resumo">
+                                [ESCREVA AQUI UMA BREVE APRESENTAÇÃO DO PRODUTO.]
+                            </p>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    [DESCREVA A UTILIDADE DO PRODUTO E COMO ELE PODE SER USADO.]
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">
+                                    R$ [PREÇO]
+                                </span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 02 -->
+                    <article class="item-produto" data-categoria="utensilios">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/peneirapote.jpg"
+                                 alt="Foto do produto 02"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/produto-02.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">UTENSÍLIOS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 02</span>
+
+                            <h3>Escorredor de alimento</h3>
+
+                            <p class="produto-resumo">
+                                [ESCREVA AQUI UMA BREVE APRESENTAÇÃO DO PRODUTO.]
+                            </p>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    [DESCREVA A UTILIDADE DO PRODUTO E COMO ELE PODE SER USADO.]
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">
+                                    R$ [PREÇO]
+                                </span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 03 -->
+                    <article class="item-produto" data-categoria="utensilios">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/borracha.jpg"
+                                 alt="Foto do produto 03"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/produto-03.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">ORGANIZAÇÃO</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 03</span>
+
+                            <h3>Borracha de panela de pressão</h3>
+
+                            <p class="produto-resumo">
+                                [ESCREVA AQUI UMA BREVE APRESENTAÇÃO DO PRODUTO.]
+                            </p>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    [DESCREVA A UTILIDADE DO PRODUTO E COMO ELE PODE SER USADO.]
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">
+                                    R$ [PREÇO]
+                                </span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 04 -->
+                    <article class="item-produto" data-categoria="panelas">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/panela2.jpg"
+                                 alt="Foto do produto 04"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/produto-04.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">PANELAS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 04</span>
+
+                            <h3>Kit completo para panela e pressão</h3>
+
+                            <p class="produto-resumo">
+                                Acompanha pino, válvula e borracha.
+                            </p>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    [DESCREVA A UTILIDADE DO PRODUTO E COMO ELE PODE SER USADO.]
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">
+                                    R$ [PREÇO]
+                                </span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 05 -->
+                    <article class="item-produto" data-categoria="utensilios">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/pinos.jpg"
+                                 alt="Foto do produto 05"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/produto-05.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">UTENSÍLIOS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 05</span>
+
+                            <h3>Pinos para panela de pressão</h3>
+
+                            <p class="produto-resumo">
+                                [ESCREVA AQUI UMA BREVE APRESENTAÇÃO DO PRODUTO.]
+                            </p>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    [DESCREVA A UTILIDADE DO PRODUTO E COMO ELE PODE SER USADO.]
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">
+                                    R$ [PREÇO]
+                                </span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 06 -->
+                    <article class="item-produto" data-categoria="outros">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/tapetes.jpg"
+                                 alt="Foto do produto 06"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/produto-06.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">OUTROS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 06</span>
+
+                            <h3>Tapetes domésticos</h3>
+
+                            <p class="produto-resumo">
+                                [ESCREVA AQUI UMA BREVE APRESENTAÇÃO DO PRODUTO.]
+                            </p>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    [DESCREVA A UTILIDADE DO PRODUTO E COMO ELE PODE SER USADO.]
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">
+                                    R$ [PREÇO]
+                                </span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <p class="catalogo-aviso">
+                    Os produtos, valores e disponibilidade podem variar.
+                    Consulte nossa equipe para mais informações.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="catalogo-contato">
+
+            <div class="container contato-catalogo-inner">
+
+                <div>
+
+                    <p class="eyebrow">FICOU COM ALGUMA DÚVIDA?</p>
+
+                    <h2>
+                        Estamos aqui para
+                        <br>
+                        <em>ajudar você.</em>
+                    </h2>
+
+                    <p>
+                        Entre em contato para saber mais sobre nossos
+                        produtos e conferir a disponibilidade.
+                    </p>
+
+                </div>
+
+                <a href="https://wa.me/5511955506180"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-light">
+
+                    Fale pelo WhatsApp
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container footer-main">
+
+            <a class="logo logo-footer" href="index.html">
+                <img class="logo-imagem logo-imagem-footer"
+                     src="img/3.png"
+                     alt="Logo Panela & Cia">
+            </a>
+
+            <p>
+                Produtos para sua casa.
+                <br>
+                Atendimento pertinho de você.
+            </p>
+
+            <div class="social">
+
+                <a href="https://wa.me/5511955506180"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp
+                </a>
+
+                <a href="https://www.instagram.com/panelaeciaa/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fa-brands fa-instagram"></i>
+                    @panelaeciaa
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2026 Panela & Cia. Todos os direitos reservados.
+            </span>
+
+            <a href="#">Voltar ao topo ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a class="whatsapp-float"
+       href="https://wa.me/5511955506180"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Conversar pelo WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- FILTRO DE CATEGORIAS -->
+    <script>
+
+        const filtros = document.querySelectorAll(".filtro");
+        const produtos = document.querySelectorAll(".item-produto");
+
+        filtros.forEach(filtro => {
+
+            filtro.addEventListener("click", () => {
+
+                filtros.forEach(item => {
+                    item.classList.remove("ativo");
+                });
+
+                filtro.classList.add("ativo");
+
+                const categoria = filtro.dataset.categoria;
+
+                produtos.forEach(produto => {
+
+                    if (
+                        categoria === "todos" ||
+                        produto.dataset.categoria === categoria
+                    ) {
+                        produto.style.display = "flex";
+                    } else {
+                        produto.style.display = "none";
+                    }
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

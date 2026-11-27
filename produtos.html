@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -19,6 +18,57 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="produtos.css">
+
+    <style>
+        .produto-detalhes {
+            display: none;
+            margin-top: 16px;
+            padding: 16px;
+            background: #f8f5f2;
+            border-radius: 12px;
+        }
+
+        .item-produto.descricao-aberta .produto-detalhes {
+            display: block;
+            animation: aparecerDescricao 0.25s ease;
+        }
+
+        .btn-descricao {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 12px;
+            padding: 9px 0;
+            border: 0;
+            background: transparent;
+            color: #9b654c;
+            font: 500 14px 'Poppins', sans-serif;
+            cursor: pointer;
+        }
+
+        .btn-descricao:hover {
+            color: #6f422f;
+        }
+
+        .btn-descricao i {
+            transition: transform 0.2s ease;
+        }
+
+        .item-produto.descricao-aberta .btn-descricao i {
+            transform: rotate(180deg);
+        }
+
+        @keyframes aparecerDescricao {
+            from {
+                opacity: 0;
+                transform: translateY(-5px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -61,7 +111,6 @@
 
     </header>
 
-
     <main>
 
         <!-- APRESENTAÇÃO -->
@@ -69,7 +118,7 @@
 
             <div class="container">
 
-                <p class="eyebrow">PAN​ELA & CIA | NOSSO CATÁLOGO</p>
+                <p class="eyebrow">PANELA & CIA | NOSSO CATÁLOGO</p>
 
                 <h1>
                     Produtos para facilitar
@@ -91,7 +140,6 @@
             </div>
 
         </section>
-
 
         <!-- CATEGORIAS -->
         <section class="catalogo-section">
@@ -115,7 +163,6 @@
                     </p>
 
                 </div>
-
 
                 <!-- FILTROS -->
                 <div class="filtros">
@@ -142,10 +189,8 @@
 
                 </div>
 
-
                 <!-- PRODUTOS -->
                 <div class="catalogo-grid">
-
 
                     <!-- PRODUTO 01 -->
                     <article class="item-produto" data-categoria="panelas">
@@ -172,22 +217,26 @@
 
                             <h3>Panela de pressão</h3>
 
-                            <p class="produto-resumo">• Marca: Tramontina
-• Capacidade: 4,5 Litros
-• Material: Alumínio/ Aço Inox
-• Compatibilidade: Fogão a gás, elétrico e vitrocerâmico 
+                            <p class="produto-resumo">
+                                • Marca: Tramontina
+                                • Capacidade: 4,5 Litros
+                                • Material: Alumínio / Aço Inox
+                                • Compatibilidade: Fogão a gás, elétrico e vitrocerâmico
 
-📦 Envio imediato
-💬 Dúvidas? Chame no WhatsApp!
+                                📦 Envio imediato
+                                💬 Dúvidas? Chame no WhatsApp!
                             </p>
-                            
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+
                             <div class="produto-detalhes">
-                                
+
                                 <strong>Para que serve?</strong>
-                                
+
                                 <p>
                                     Cozinhe seus pratos favoritos em muito menos tempo e com total tranquilidade. Ideal para o dia a dia, esta panela combina durabilidade com sistemas avançados de segurança para você preparar carnes, grãos e legumes sem medo.
-                                    
                                 </p>
 
                             </div>
@@ -209,7 +258,6 @@
                         </div>
 
                     </article>
-
 
                     <!-- PRODUTO 02 -->
                     <article class="item-produto" data-categoria="utensilios">
@@ -237,12 +285,15 @@
                             <h3>Escorredor de alimento</h3>
 
                             <p class="produto-resumo">
-                                • Material: Aço Inox 
-
-• Tamanhos: Pequeno / Médio / Grande
-• Cor: Inox 
-💬 Interessados, chamem no WhatsApp!
+                                • Material: Aço Inox
+                                • Tamanhos: Pequeno / Médio / Grande
+                                • Cor: Inox
+                                💬 Interessados, chamem no WhatsApp!
                             </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
 
                             <div class="produto-detalhes">
 
@@ -271,7 +322,6 @@
                         </div>
 
                     </article>
-
 
                     <!-- PRODUTO 03 -->
                     <article class="item-produto" data-categoria="utensilios">
@@ -302,6 +352,10 @@
                                 [ESCREVA AQUI UMA BREVE APRESENTAÇÃO DO PRODUTO.]
                             </p>
 
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+
                             <div class="produto-detalhes">
 
                                 <strong>Para que serve?</strong>
@@ -329,9 +383,7 @@
                         </div>
 
                     </article>
-
-
-                    <!-- PRODUTO 04 -->
+                                        <!-- PRODUTO 04 -->
                     <article class="item-produto" data-categoria="panelas">
 
                         <div class="produto-imagem">
@@ -358,25 +410,27 @@
 
                             <p class="produto-resumo">
                                 • 1x Anel de Vedação (Borracha/Silicone): Garante fechamento hermético sem perda de vapor.
-• 1x Pino Central (Haste): Encaixe preciso para regular a saída do vapor.
-• 1x Peso / Válvula de Trabalho: Controla a pressão interna corretamente.
+                                • 1x Pino Central (Haste): Encaixe preciso para regular a saída do vapor.
+                                • 1x Peso / Válvula de Trabalho: Controla a pressão interna corretamente.
                             </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
 
                             <div class="produto-detalhes">
 
                                 <strong>Para que serve?</strong>
 
                                 <p>
-                                  Renove sua panela de pressão com um único kit! Ideal para fazer a manutenção preventiva e garantir que sua panela volte a pegar pressão rápido, sem vazamentos e com total segurança para a sua família.
+                                    Renove sua panela de pressão com um único kit! Ideal para fazer a manutenção preventiva e garantir que sua panela volte a pegar pressão rápido, sem vazamentos e com total segurança para a sua família.
                                 </p>
 
                             </div>
 
                             <div class="produto-rodape">
 
-                                <span class="preco-produto">
-                                    R$ [PREÇO]
-                                </span>
+                                <span class="preco-produto">R$ [PREÇO]</span>
 
                                 <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
                                    target="_blank"
@@ -417,28 +471,32 @@
                             <h3>Pinos para panela de pressão</h3>
 
                             <p class="produto-resumo">
-                              • Modelo Tradicional (Plástico / Baquelite): Leve, prático, não esquenta tanto ao toque e tem excelente custo-benefício para o uso diário.
-• Modelo Super Resistente (Metal / Aço Inox / Alumínio): Alta durabilidade, não resseca, não quebra em quedas e suporta uso intenso por muitos anos.
+                                • Modelo Tradicional (Plástico / Baquelite): Leve, prático, não esquenta tanto ao toque e tem excelente custo-benefício para o uso diário.
+
+                                • Modelo Super Resistente (Metal / Aço Inox / Alumínio): Alta durabilidade, não resseca, não quebra em quedas e suporta uso intenso por muitos anos.
                             </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
 
                             <div class="produto-detalhes">
 
                                 <strong>Para que serve?</strong>
 
                                 <p>
-                                   • Controle Preciso: Libera o excesso de vapor na medida certa para evitar acidentes.
-• Encaixe Perfeito: Furo calibrado para encaixe firme na haste central da tampa.
-• Segurança em Dia: Evita falhas na pressurização e reduz o tempo de cozimento.
+                                    • Controle Preciso: Libera o excesso de vapor na medida certa para evitar acidentes.
 
+                                    • Encaixe Perfeito: Furo calibrado para encaixe firme na haste central da tampa.
+
+                                    • Segurança em Dia: Evita falhas na pressurização e reduz o tempo de cozimento.
                                 </p>
 
                             </div>
 
                             <div class="produto-rodape">
 
-                                <span class="preco-produto">
-                                    R$ [PREÇO]
-                                </span>
+                                <span class="preco-produto">R$ [PREÇO]</span>
 
                                 <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
                                    target="_blank"
@@ -479,31 +537,40 @@
                             <h3>Tapetes domésticos</h3>
 
                             <p class="produto-resumo">
-                              • Segurança no Dia a Dia: Base antiderrapante (remover se não for antiderrapante) que evita escorregões e mantém o tapete firme no lugar.
-• Fácil de Limpar: Material prático que não acumula sujeira pesada, ideal para aspirar ou lavar (indicar se pode ir na máquina).
-• Toque Agradável: Textura macia e confortável para pisar.
-• Versátil: Perfeito para sala, quarto, cozinha, banheiro, corredor ou porta de entrada.
+                                • Segurança no Dia a Dia: Base antiderrapante (remover se não for antiderrapante) que evita escorregões e mantém o tapete firme no lugar.
+
+                                • Fácil de Limpar: Material prático que não acumula sujeira pesada, ideal para aspirar ou lavar (indicar se pode ir na máquina).
+
+                                • Toque Agradável: Textura macia e confortável para pisar.
+
+                                • Versátil: Perfeito para sala, quarto, cozinha, banheiro, corredor ou porta de entrada.
                             </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
 
                             <div class="produto-detalhes">
 
-                                <strong>Para que serve?</strong>
+                                <strong>Informações do produto</strong>
 
                                 <p>
                                     • Ambiente indicado: (Ex: Sala / Quarto / Jogo de Cozinha 3 peças / Banheiro / Capacho)
-• Material: (Ex: Algodão / Poliéster / Felpudo / Sisal / PVC)
-• Medidas: 1,50m x 2,00m / Passadeira 1,20m x 0,40m + 2 tapetes 0,60m x 0,40m
-• Cores / Estampas disponíveis: Cinza, Bege, Preto
-💬 Quer ver fotos das estampas e cores disponíveis? Chame no WhatsApp
+
+                                    • Material: (Ex: Algodão / Poliéster / Felpudo / Sisal / PVC)
+
+                                    • Medidas: 1,50m x 2,00m / Passadeira 1,20m x 0,40m + 2 tapetes 0,60m x 0,40m
+
+                                    • Cores / Estampas disponíveis: Cinza, Bege, Preto.
+
+                                    💬 Quer ver fotos das estampas e cores disponíveis? Chame no WhatsApp.
                                 </p>
 
                             </div>
 
                             <div class="produto-rodape">
 
-                                <span class="preco-produto">
-                                    R$ [PREÇO]
-                                </span>
+                                <span class="preco-produto">R$ [PREÇO]</span>
 
                                 <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
                                    target="_blank"
@@ -519,6 +586,233 @@
 
                 </div>
 
+                <p class="catalogo-aviso">
+                    Os produtos, valores e disponibilidade podem variar.
+                    Consulte nossa equipe para mais informações.
+                </p>
+
+                <!-- SEGUNDA LINHA DE PRODUTOS -->
+                <div class="catalogo-grid">
+
+                    <!-- PRODUTO 07 -->
+                    <article class="item-produto" data-categoria="panelas">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/chinelo.jpg"
+                                 alt="Foto do produto 07"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/chinelo.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">CORREIA</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 07</span>
+
+                            <h3>Par de Correia</h3>
+
+                            <p class="produto-resumo">
+                                Material: Borracha macia e resistente (não resseca fácil).
+
+                                Modelo: Tradicional (tira larga) / Slim (tira fina).
+
+                                Encaixe: Pino padrão compatível com a maioria dos chinelos de dedo do mercado.
+
+                                Conteúdo da embalagem: 1 par de correias.
+
+                                Cores Disponíveis: Preto, Branco, Azul Marinho, Cinza, Marrom, Bege / Areia, Vermelho, Amarelo, Laranja, Verde Bandeira, Azul Royal, Rosa Pink, Roxo, Rosa Bebê, Azul Bebê, Verde Água / Menta, Lilás. Metalizadas: Dourado, Prata, Rose Gold, Bronze.
+                            </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Guia de tamanhos e instalação</strong>
+
+                                <p>
+                                    Guia de Tamanhos Disponíveis (a numeração da correia segue a numeração do solado do chinelo).
+
+                                    Infantil: 23/24 | 25/26 | 27/28 | 29/30 | 31/32.
+
+                                    Adulto: 33/34 | 35/36 | 37/38 | 39/40 | 41/42 | 43/44.
+
+                                    Dica de Instalação:
+
+                                    Para facilitar o encaixe nos furos do solado, aplique uma gota de detergente neutro ou óleo corporal nos pinos da correia e empurre com cuidado usando o auxílio de uma chave de fenda sem ponta ou alicate de bico fino.
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">R$ [PREÇO]</span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PRODUTO 08 -->
+                    <article class="item-produto" data-categoria="utensilios">
+
+                        <div class="produto-imagem">
+
+                            <img src="IMG/cuscuz.jpg"
+                                 alt="Foto do produto 08"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/cuscuz.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">UTENSÍLIOS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 08</span>
+
+                            <h3>Cuscuzeira</h3>
+
+                            <p class="produto-resumo">
+                                Material: Alumínio polido de alta resistência, alumínio com revestimento antiaderente ou aço inox.
+
+                                Alças e Pegador: Baquelite antitérmico (não esquenta, garantindo segurança no manuseio).
+
+                                Compatibilidade: Fogões a gás, elétrico e vitrocerâmico.
+
+                                Conteúdo da embalagem: 1 caldeirão base, 1 grelha/peneira interna removível e 1 tampa.
+
+                                Tamanhos e Capacidades Disponíveis:
+
+                                Individual / Pequena (Nº 12 ou 14): Ideal para 1 a 2 porções (aprox. 800 ml a 1,2 L).
+
+                                Média / Padrão (Nº 16 ou 18): Ideal para 3 a 4 porções (aprox. 1,8 L a 2,5 L).
+
+                                Grande / Família (Nº 20 ou 22): Ideal para 5 ou mais porções (aprox. 3,0 L a 4,0 L).
+                            </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    Prepare um cuscuz fofinho, saboroso e no ponto certo em poucos minutos! Nossa cuscuzeira foi desenvolvida para garantir o cozimento uniforme no vapor, preservando a umidade e o sabor dos alimentos. Além do tradicional cuscuz de milho ou tapioca, é perfeita para cozinhar legumes no vapor de forma saudável e prática no dia a dia.
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">R$ [PREÇO]</span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                                        <!-- PRODUTO 09 -->
+                    <article class="item-produto" data-categoria="utensilios">
+
+                        <div class="produto-imagem">
+
+                            <img src="img/panqueca.jpg"
+                                 alt="Foto do produto 09"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                            <div class="imagem-vazia">
+                                <i class="fa-regular fa-image"></i>
+                                <span>ADICIONE SUA FOTO</span>
+                                <small>img/panqueca.jpg</small>
+                            </div>
+
+                            <span class="categoria-tag">PANELAS</span>
+
+                        </div>
+
+                        <div class="item-conteudo">
+
+                            <span class="numero-produto">PRODUTO 09</span>
+
+                            <h3>Frigideira Panquequeira</h3>
+
+                            <p class="produto-resumo">
+                                Material: [Escolha: Alumínio com revestimento antiaderente / Revestimento cerâmico / Ferro fundido].
+
+                                Bordas: Baixas (ideal para deslizar e virar massas com facilidade).
+
+                                Cabo: Baquelite antitérmico (não esquenta, oferecendo firmeza e segurança ao segurar).
+
+                                Livre de PFOA: Revestimento seguro, que permite cozinhar com pouco ou nenhum óleo.
+
+                                Compatibilidade: Fogões a gás, elétrico e vitrocerâmico (manter "e indução" apenas se o fundo for magnético).
+
+                                Conteúdo da embalagem: 1 frigideira panquequeira.
+                            </p>
+
+                            <button class="btn-descricao" type="button" aria-expanded="false">
+                                Ver descrição <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+
+                            <div class="produto-detalhes">
+
+                                <strong>Para que serve?</strong>
+
+                                <p>
+                                    Faça panquecas fininhas, tapiocas soltinhas, crepes e omeletes sem esforço e sem grudar! Com bordas baixas e arredondadas, esta panquequeira foi projetada especialmente para facilitar o manuseio com a espátula na hora de virar ou enrolar a massa. Seu corpo distribui o calor de maneira rápida e uniforme, economizando gás e garantindo o ponto perfeito em cada preparo.
+                                </p>
+
+                            </div>
+
+                            <div class="produto-rodape">
+
+                                <span class="preco-produto">R$ [PREÇO]</span>
+
+                                <a href="https://wa.me/5511955506180?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20um%20produto%20do%20cat%C3%A1logo."
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Consultar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
 
                 <p class="catalogo-aviso">
                     Os produtos, valores e disponibilidade podem variar.
@@ -528,7 +822,6 @@
             </div>
 
         </section>
-
 
         <!-- CONTATO -->
         <section class="catalogo-contato">
@@ -567,7 +860,6 @@
         </section>
 
     </main>
-
 
     <!-- RODAPÉ -->
     <footer class="footer">
@@ -618,7 +910,6 @@
 
     </footer>
 
-
     <!-- WHATSAPP FLUTUANTE -->
     <a class="whatsapp-float"
        href="https://wa.me/5511955506180"
@@ -630,13 +921,34 @@
 
     </a>
 
-
-    <!-- FILTRO DE CATEGORIAS -->
+    <!-- FILTROS E DESCRIÇÕES -->
     <script>
 
         const filtros = document.querySelectorAll(".filtro");
         const produtos = document.querySelectorAll(".item-produto");
 
+        // ABRIR E FECHAR DESCRIÇÕES
+        produtos.forEach(produto => {
+
+            const botaoDescricao = produto.querySelector(".btn-descricao");
+
+            if (!botaoDescricao) return;
+
+            botaoDescricao.addEventListener("click", () => {
+
+                const estaAberta = produto.classList.toggle("descricao-aberta");
+
+                botaoDescricao.setAttribute("aria-expanded", estaAberta);
+
+                botaoDescricao.innerHTML = estaAberta
+                    ? 'Ocultar descrição <i class="fa-solid fa-chevron-down"></i>'
+                    : 'Ver descrição <i class="fa-solid fa-chevron-down"></i>';
+
+            });
+
+        });
+
+        // FILTRO DE CATEGORIAS
         filtros.forEach(filtro => {
 
             filtro.addEventListener("click", () => {
@@ -651,14 +963,11 @@
 
                 produtos.forEach(produto => {
 
-                    if (
+                    const corresponde =
                         categoria === "todos" ||
-                        produto.dataset.categoria === categoria
-                    ) {
-                        produto.style.display = "flex";
-                    } else {
-                        produto.style.display = "none";
-                    }
+                        produto.dataset.categoria === categoria;
+
+                    produto.style.display = corresponde ? "flex" : "none";
 
                 });
 
